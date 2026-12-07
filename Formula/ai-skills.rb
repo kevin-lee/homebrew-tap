@@ -6,28 +6,28 @@ class AiSkills < Formula
   on_macos do
     on_arm do
       on_tahoe :or_newer do
-        url "https://github.com/kevin-lee/ai-skills/releases/download/v2.11.0/aiskills-macos-26-arm64"
-        sha256 "2212766bd1ca713912c41bf95ba7b9bd4d3dc251ad535705dcafc07cd80b75c2"
+        url "https://github.com/kevin-lee/ai-skills/releases/download/v2.12.0/aiskills-macos-26-arm64"
+        sha256 "7828a9481ec6ccf930083502f64a0c2a7599a0cfc4c187faa7d5d16c3cded09c"
       end
       on_sequoia :or_older do
-        url "https://github.com/kevin-lee/ai-skills/releases/download/v2.11.0/aiskills-macos-15-arm64"
-        sha256 "f6bf075e41e01b872015786cde2f3338fbe4483156ae45fe9ad40adc1fabd5eb"
+        url "https://github.com/kevin-lee/ai-skills/releases/download/v2.12.0/aiskills-macos-15-arm64"
+        sha256 "0be474013eaf099dbe22358d42855c8b9e2a4ec2e2b20937bb19251d468e7c8d"
       end
     end
     on_intel do
-      url "https://github.com/kevin-lee/ai-skills/releases/download/v2.11.0/aiskills-macos-15-intel"
-      sha256 "31c40830852dc738b28956519a5ca81c9eab7ff5f004c7c3db8f473271b0bd90"
+      url "https://github.com/kevin-lee/ai-skills/releases/download/v2.12.0/aiskills-macos-15-intel"
+      sha256 "a8ab9760724c5f67f330cfc7bca1769cd6d232ca10d1d80b8f2cb4533cc156b5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kevin-lee/ai-skills/releases/download/v2.11.0/aiskills-linux-arm64"
-      sha256 "21b4d6b43c68ac44a7b51f3c1c5e0d6df25532256158b7c0d4c599120edd4257"
+      url "https://github.com/kevin-lee/ai-skills/releases/download/v2.12.0/aiskills-linux-arm64"
+      sha256 "ea20758607413726ad62f0fa28f18ada639a0d5b6a97f99d96c4bebeea8633fe"
     end
     on_intel do
-      url "https://github.com/kevin-lee/ai-skills/releases/download/v2.11.0/aiskills-linux-x86_64"
-      sha256 "8dccd9fec98aeb5d6dcdab81ccc52b25ae043ec32f8b34c38d7fd83f85fc02f9"
+      url "https://github.com/kevin-lee/ai-skills/releases/download/v2.12.0/aiskills-linux-x86_64"
+      sha256 "0a41c3021f7c4fc96a4c4d9a37631baed09cb6ffc65700415b92daeebc0929e3"
     end
   end
 
